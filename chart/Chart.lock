@@ -1,6 +1,6 @@
 dependencies:
 - name: reloader
   repository: oci://ghcr.io/stakater/charts
-  version: 2.2.19
-digest: sha256:c1da46eaf1833902e648d7ed9873e0bd2fb99451dc3c7cf1bb1e325e6fff7858
-generated: "2026-11-06T11:35:27.212254544Z"
+  version: 3.0.0-beta.6
+digest: sha256:068c5fa74f74f5b46c7d88ed7ef5307e20678029a4b94dc7e3dcfc580b0c0c29
+generated: "2026-12-11T19:53:37.045719212Z"
